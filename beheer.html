@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CalendarRoute - Beheer</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="index.html" class="brand">CalendarRoute</a>
+    <span>Beheer</span>
+  </header>
+
+  <main class="container">
+    <h1>Routebeheer</h1>
+    <p>Zoek straten, stel routes samen en wijs ze toe aan vrijwilligers.</p>
+
+    <section class="panel">
+      <h2>1. Gemeente en straten</h2>
+
+      <label for="town">Gemeente</label>
+      <input id="town" type="text" placeholder="Kruisem">
+
+      <label for="streetSearch">Straat zoeken</label>
+      <div class="search-row">
+        <input id="streetSearch" type="text" placeholder="Straatnaam">
+        <button id="searchStreetButton">Zoeken</button>
+      </div>
+
+      <div id="searchStatus" class="status"></div>
+      <div id="searchResults"></div>
+
+      <h3>Geselecteerde straten</h3>
+      <div id="selectedStreets" class="street-list">
+        Nog geen straten geselecteerd.
+      </div>
+
+      <button id="clearStreetsButton" class="secondary">
+        Selectie wissen
+      </button>
+    </section>
+
+    <section class="panel">
+      <h2>2. Vrijwilliger toewijzen</h2>
+
+      <label for="volunteerName">Naam vrijwilliger</label>
+      <input id="volunteerName" type="text" placeholder="Naam">
+
+      <button id="saveRouteButton">Route opslaan</button>
+      <div id="saveStatus" class="status"></div>
+    </section>
+
+    <section class="panel">
+      <h2>3. Opgeslagen routes</h2>
+      <div id="savedRoutes"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Kaart</h2>
+      <div id="map"></div>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="js/opslag.js"></script>
+  <script src="js/beheer.js"></script>
+</body>
+</html>

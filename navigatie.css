@@ -1,0 +1,70 @@
+.navigation-instruction {
+  min-height: 115px;
+  display: flex;
+  align-items: center;
+  padding: 25px;
+  margin: 18px 0;
+  background: var(--navy);
+  color: white;
+  border-left: 7px solid var(--primary);
+  border-radius: 5px;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 27px;
+  font-weight: 700;
+  text-transform: uppercase;
+  box-shadow: 0 5px 16px rgba(20, 36, 58, 0.13);
+  transition: background 0.2s;
+}
+
+.navigation-instruction.active {
+  background: #222222;
+  border-left-color: #ef3948;
+}
+
+.navigation-instruction.finished {
+  background: #176b4d;
+  border-left-color: #35bd85;
+}
+
+.navigation-instruction.error {
+  background: #8e1e2a;
+  border-left-color: #ff5968;
+}
+
+.gps-buttons {
+  margin-top: 16px;
+}
+
+.gps-marker {
+  background: var(--primary);
+  border: 4px solid white;
+  border-radius: 50%;
+  box-shadow: 0 0 0 5px rgba(200, 32, 47, 0.2);
+}
+
+.destination-marker {
+  background: #e45b5b;
+  border: 3px solid white;
+  border-radius: 50%;
+}
+
+.street-completed {
+  color: var(--success);
+  text-decoration: line-through;
+}
+
+.street-pending {
+  color: var(--text);
+}
+
+.navigation-details strong {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 650px) {
+  .navigation-instruction {
+    min-height: 95px;
+    padding: 19px;
+    font-size: 23px;
+  }
+}

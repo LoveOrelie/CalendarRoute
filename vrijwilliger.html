@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CalendarRoute - Vrijwilliger</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/navigatie.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="index.html" class="brand">CalendarRoute</a>
+    <span>Vrijwilliger</span>
+  </header>
+
+  <main class="container">
+    <h1>Mijn route</h1>
+
+    <section class="panel">
+      <label for="volunteerSelect">Kies je naam</label>
+      <select id="volunteerSelect">
+        <option value="">Selecteer je naam</option>
+      </select>
+
+      <div id="routeStatus" class="status">
+        Kies je naam om je route te bekijken.
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Mijn straten</h2>
+      <div id="volunteerStreets" class="street-list">
+        Nog geen route geselecteerd.
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Navigatie</h2>
+
+      <div class="navigation-settings">
+        <label for="transportMode">Vervoer</label>
+        <select id="transportMode">
+          <option value="walking">Wandelen</option>
+          <option value="driving">Autorijden</option>
+        </select>
+      </div>
+
+      <div class="navigation-buttons">
+        <button id="startNavigationButton">Start navigatie</button>
+        <button id="stopNavigationButton" class="secondary" disabled>
+          Stop navigatie
+        </button>
+      </div>
+
+      <div id="navigationStatus" class="status">
+        Navigatie is nog niet gestart.
+      </div>
+
+      <div id="navigationInstruction" class="navigation-instruction">
+        De volgende aanwijzing verschijnt hier.
+      </div>
+
+      <div class="navigation-details">
+        <div>
+          <span>Afstand</span>
+          <strong id="remainingDistance">--</strong>
+        </div>
+        <div>
+          <span>Resterende tijd</span>
+          <strong id="remainingDuration">--</strong>
+        </div>
+      </div>
+
+      <div id="map"></div>
+
+      <div class="gps-buttons">
+        <button id="startGpsButton" class="secondary">Start GPS</button>
+        <button id="stopGpsButton" class="secondary" disabled>Stop GPS</button>
+      </div>
+
+      <div id="gpsStatus" class="status">
+        GPS is niet actief.
+      </div>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="js/opslag.js"></script>
+  <script src="js/route.js"></script>
+  <script src="js/vrijwilliger.js"></script>
+  <script src="js/navigatie.js"></script>
+</body>
+</html>
